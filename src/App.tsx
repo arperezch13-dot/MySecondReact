@@ -9,9 +9,8 @@ function App() {
 
   return (
     <>
-      <img src={carritoLogo} alt="Carrito de compras" className="carrito-logo" />
-      <MiniStore />
-      <Epstein />
+      <Epstein tittle="‘Really a lot of amazing beauty’: emails show how model scout connected Epstein with young women" imageSrc={epstein} description="Daniel Siad, facing allegation of rape in France, appears in more than 1,000 documents in latest declassified files." />
+      <Epstein tittle="‘Really a lot of amazing beauty’: emails show how model scout connected Epstein with young women" imageSrc={epstein} description="Daniel Siad, facing allegation of rape in France, appears in more than 1,000 documents in latest declassified files." />
     </>
   )
 }
