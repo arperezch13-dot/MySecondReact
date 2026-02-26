@@ -1,0 +1,59 @@
+.card-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.product-card {
+    color: #333;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 200px;
+  padding: 16px;
+  text-align: center;
+}
+
+.product-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.product-price {
+    
+    font-size: 16px;
+    color: #888;
+}
+
+.buy-button {
+    margin-top: 12px;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: #0056b3;
+}
+
+.no-purchase-button {
+
+    margin-top: 12px;
+    padding: 8px 16px;
+    background-color: #ccc;
+    color: #666;
+    border: none;
+    border-radius: 4px;
+    cursor: not-allowed;
+}
+
+.carrito-logo {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+}
